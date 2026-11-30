@@ -1,3 +1,5 @@
+This repo has been archived. Work continues in https://github.com/sabetts/rustynails/
+
 # Intro
 
 This is a vibe-coded clone of dired in Rust.
